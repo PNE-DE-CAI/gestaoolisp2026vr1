@@ -218,6 +218,6 @@ $('save').onclick = save;
 document.querySelectorAll('[data-photo]').forEach(function (b) { b.onclick = function () { foto = b.dataset.photo; markPhoto(); }; });
 if (!senha) pedirSenha('Digite a senha da equipe:');
 if (senha) load(); else offline('toque em Atualizar para digitar a senha');
-setInterval(function () { if (!document.hidden) load(); }, 10000);
+setInterval(function () { if (!document.hidden) load(); }, 30000);
 document.addEventListener('visibilitychange', function () { if (!document.hidden) load(); });
 </script></body></html>
